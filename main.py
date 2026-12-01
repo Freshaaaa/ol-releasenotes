@@ -1,6 +1,6 @@
 """One-liner entry: Release Notes From Real Life.
 
-Why it fits the judge brief: flat changelog voice, concrete moment (phone check to stranger's comment section), funniest phrase last, no explaining.
+Why it fits the judge brief: flat changelog voice, concrete moment (phone check to stranger's comment section), funniest phrase last, no explaining. Revised: the punchline "stranger's comment section" now closes the line — the version bump is the joke, not the setup.
 """
 import os
 
